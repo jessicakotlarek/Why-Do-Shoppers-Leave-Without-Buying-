@@ -7,13 +7,13 @@ Using about 20 million clicks from a real online cosmetics store (Oct 2019 – F
 - predicts whether a visit with an add-to-cart ends in a purchase (logistic regression and random forest, with balanced class weights; evaluated with F1 for buyers)
 - groups shoppers into five types with K-means, visualized with PCA
 
-The full write-up is in `Ecommerse_Project_Report.pdf`.
+The full write-up is in `Ecommerse Project Report.pdf`.
 
 ## Repository contents
 | File | What it is |
 |---|---|
 | `ProgrammingForMLFinalProject.ipynb` | All code, with outputs: cleaning, feature engineering, models, clustering |
-| `Ecommerse_Project_Report.pdf` | Final report (ACM format) |
+| `Ecommerse Project Report.pdf` | Final report (ACM format) |
 | `requirements.txt` | Python packages used |
 | `data/` | Empty in the repo. Put the Kaggle CSVs here (see below) |
 
@@ -21,7 +21,6 @@ The full write-up is in `Ecommerse_Project_Report.pdf`.
 The data is too large for GitHub (about 2 GB), so it is not included.
 
 1. Download the dataset from Kaggle: [eCommerce Events History in Cosmetics Shop](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-cosmetics-shop)
-   (or with the Kaggle CLI: `kaggle datasets download -d mkechinov/ecommerce-events-history-in-cosmetics-shop`)
 2. Unzip it and put the five CSV files in the `data/` folder:
    ```
    data/2019-Oct.csv
